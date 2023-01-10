@@ -12,7 +12,7 @@ To get all ratings and artwork to make the skin look the best you will want to s
 4. Install TMDBHelper players to allow play though other addons , Go back into TMDBHelper settings > Players > update players from URL , Enter http://bit.ly/tmdbplayers . Click Yes to download players from URL . Click Yes to clear existing players first . 
 ![68747470733a2f2f692e696d6775722e636f6d2f72356f414132642e706e67](https://user-images.githubusercontent.com/17692472/211546811-26cb9721-dadc-4694-a0a7-7500a4f5a720.png)
 
-5. Its also suggested Removing / blanking the MPAA rating prefix under General > "MPAA rating prefix " 
+5. I also suggest Removing/blanking out the MPAA rating prefix under General > "MPAA rating prefix " 
 ![68747470733a2f2f692e696d6775722e636f6d2f5a42774159454a2e706e67](https://user-images.githubusercontent.com/17692472/211546949-aafb36db-82e8-4a66-9b26-ef4c9be02817.png)
 
 6. For any addons you use , its best if you also enter any Fanart/OMDb keys in its settings if the addon supports this. it will allow the addon to fetch meta info and artwork directly instead of relying on the skin to try to do the lookup and is faster.
