@@ -1,4 +1,4 @@
-Welcome to the skin.auramod wiki!
+Welcome to the Kodi AuraMod Skin Instructions and Setup Wiki!
 
 https://github.com/jojobrogess/skin.auramod/wiki/Install-Instructions
 
