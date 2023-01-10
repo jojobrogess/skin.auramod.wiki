@@ -1,5 +1,7 @@
 # AuraMod Install Instructions and Setup Wiki!
 
+![119548063-d2253d80-bd63-11eb-8db7-a1d6062788b2](https://user-images.githubusercontent.com/17692472/211578162-a91f3c8c-6aeb-4f1e-93be-32582ae8bb54.png)
+
 *****************************************************************************************************************************************************
 
 ## -Install Instructions:
