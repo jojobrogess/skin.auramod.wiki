@@ -1,4 +1,4 @@
-# Welcome to the AuraMod Install Instructions and Setup Wiki!
+# AuraMod Install Instructions and Setup Wiki!
 
 *****************************************************************************************************************************************************
 
