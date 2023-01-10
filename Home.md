@@ -1,4 +1,4 @@
-# Welcome to the AuraMod Skin Instructions and Setup Wiki!
+# Welcome to the AuraMod Install Instructions and Setup Wiki!
 
 *****************************************************************************************************************************************************
 
