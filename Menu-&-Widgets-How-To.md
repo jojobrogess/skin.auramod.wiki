@@ -1,0 +1,1 @@
+Menu & Widgets How To overview of settings and what they do with images and descriptions
