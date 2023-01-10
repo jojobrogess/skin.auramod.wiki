@@ -1,0 +1,1 @@
+Dependency Setup for various AuraMOd dependencies as well as an overview of settings and what they do with images and descriptions
