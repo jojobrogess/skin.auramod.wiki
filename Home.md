@@ -11,7 +11,7 @@
 
 *****************************************************************************************************************************************************
 
-## -Core Skin Setup:
+## -Core Skin Setup & Information:
 
 [Home Style & Menu Style]( https://github.com/jojobrogess/skin.auramod/wiki/Home-Style-&-Menu-Style)
 
@@ -19,7 +19,7 @@
 
 *****************************************************************************************************************************************************
 
-## -Additional Skin Setup:
+## -Additional Skin Setup & Information:
 
 [Skin Settings]( https://github.com/jojobrogess/skin.auramod/wiki/Skin-Settings)
 
