@@ -14,4 +14,6 @@ https://github.com/jojobrogess/skin.auramod/wiki/Menu-&-Widgets-How-To
 
 https://github.com/jojobrogess/skin.auramod/wiki/Movie-&-TV-Hubs
 
+https://github.com/jojobrogess/skin.auramod/wiki/Home-Spotlights
+
 
