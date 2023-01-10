@@ -2,6 +2,8 @@
 
 *****************************************************************************************************************************************************
 
+## Install Instructions
+
 https://github.com/jojobrogess/skin.auramod/wiki/Install-Instructions
 
 https://github.com/jojobrogess/skin.auramod/wiki/Post-Install-Instructions
@@ -9,11 +11,15 @@ https://github.com/jojobrogess/skin.auramod/wiki/Post-Install-Instructions
 
 *****************************************************************************************************************************************************
 
+## Core Skin Setup
+
 https://github.com/jojobrogess/skin.auramod/wiki/Home-Style-&-Menu-Style
 
 https://github.com/jojobrogess/skin.auramod/wiki/Dependency-Setup
 
 *****************************************************************************************************************************************************
+
+## Additional Skin Setup
 
 https://github.com/jojobrogess/skin.auramod/wiki/Skin-Settings
 
