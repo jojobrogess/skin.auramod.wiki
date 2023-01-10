@@ -13,9 +13,9 @@
 
 ## -Core Skin Setup & Information:
 
-[Home Style & Menu Style]( https://github.com/jojobrogess/skin.auramod/wiki/Home-Style-&-Menu-Style)
-
 [Dependency Setup](https://github.com/jojobrogess/skin.auramod/wiki/Dependency-Setup)
+
+[Home Style & Menu Style]( https://github.com/jojobrogess/skin.auramod/wiki/Home-Style-&-Menu-Style)
 
 *****************************************************************************************************************************************************
 
