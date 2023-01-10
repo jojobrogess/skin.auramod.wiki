@@ -1,5 +1,7 @@
 # Welcome to the AuraMod Skin Instructions and Setup Wiki!
 
+*****************************************************************************************************************************************************
+
 https://github.com/jojobrogess/skin.auramod/wiki/Install-Instructions
 
 https://github.com/jojobrogess/skin.auramod/wiki/Post-Install-Instructions
