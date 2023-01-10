@@ -1,1 +1,1 @@
-Wiki cred @jojobrogess
+Wiki created by @jojobrogess
