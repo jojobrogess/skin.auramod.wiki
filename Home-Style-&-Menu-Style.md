@@ -1,6 +1,8 @@
 Home Style & Menu Style Image and descriptions 
 
 
+## -Additional Skin Setup & Information:
+
 * [Dependency Setup](https://github.com/jojobrogess/skin.auramod/wiki/Dependency-Setup)
 * [Skin Settings]( https://github.com/jojobrogess/skin.auramod/wiki/Skin-Settings)
 * [Menu & Widgets How To](https://github.com/jojobrogess/skin.auramod/wiki/Menu-&-Widgets-How-To)
