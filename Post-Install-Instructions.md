@@ -28,7 +28,8 @@ Click **Yes** to download players from URL. Click **Yes** to clear existing play
 ********************************************************************************************************************************************************
 
 # You're good to go! 
-### Check out some of the pages below. They will help with fully finishing the setup of the skin:
+### Check out some of the pages below. 
+They will help with fully finishing the setup of the skin and with understanding what the settings actually do:
 
 * [Dependency Setup](https://github.com/jojobrogess/skin.auramod/wiki/Dependency-Setup)
 * [Home Style & Menu Style]( https://github.com/jojobrogess/skin.auramod/wiki/Home-Style-&-Menu-Style) 
@@ -36,7 +37,6 @@ Click **Yes** to download players from URL. Click **Yes** to clear existing play
 * [Menu & Widgets How To](https://github.com/jojobrogess/skin.auramod/wiki/Menu-&-Widgets-How-To)
 * [Movie & TV Hubs](https://github.com/jojobrogess/skin.auramod/wiki/Movie-&-TV-Hubs)
 * [Home Spotlights](https://github.com/jojobrogess/skin.auramod/wiki/Home-Spotlights)
-
-
+* [Search Lists -How To](https://github.com/jojobrogess/skin.auramod/wiki/Search-Lists)
 
 Understand after certain actions, **Skin Shortcuts** will have to rebuild your menu. Always let this complete!
