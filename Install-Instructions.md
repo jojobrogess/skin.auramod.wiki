@@ -28,6 +28,4 @@
 
 7. Install **AuraMOD** from _Auramod Repo AIO_ by going to _install from repository_ **>** _Auramod Repo AIO_ **>** _Look and feel_ **>** _Skin_. **Wait for it to complete** , switch skins when prompted.
 
-8. Restart Kodi after going though AuraMod's first time Wizard
-
-Proceed to the [Post Install Instructions](https://github.com/SerpentDrago/skin.auramod/wiki/Post-Install-Instructions) in the wiki.
+### Proceed to the [Wizard Install Walkthrough](https://github.com/jojobrogess/skin.auramod/wiki/Wizard-Install-Walkthrough)
