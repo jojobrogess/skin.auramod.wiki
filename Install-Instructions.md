@@ -14,6 +14,8 @@ This will allow you to choose when to update, and help with avoiding bugs.
 
 *****************************************************************************************************************************************************
 
+#### If you want a step by step photo walkthrough continue to the next section bellow.
+
 1. Install repository.auramod.aio-1.0.zip from https://serpentdrago.github.io/ You can add it as a kodi file manager source.
 
 2. Install Marcelveldt's BETA repository and jurialmunkey Alpha Repository , you can install them FROM Auramod Repo AIO you just installed. Install from repository > Auramod Repo AIO > Add-on Repository
@@ -28,32 +30,29 @@ This will allow you to choose when to update, and help with avoiding bugs.
 
 7. Install AuraMOD from Auramod Repo AIO by going install from repository > Auramod Repo AIO > Look and feel > Skin Wait for it to complete , switching skins when prompted
 
-If you want a step by step photo walkthrough continue to the next section.
-
-Otherwise proceed to the [Wizard Install Walkthrough](https://github.com/jojobrogess/skin.auramod/wiki/Wizard-Install-Walkthrough)
-
+#### Proceed to the [Wizard Install Walkthrough](https://github.com/jojobrogess/skin.auramod/wiki/Wizard-Install-Walkthrough).
 
 *****************************************************************************************************************************************************
 *****************************************************************************************************************************************************
 
-### Install Instructions:
+## Step by Step Photo Walkthrough Install Instructions:
 
-1. Go into the Kodi File Manager and add https://serpentdrago.github.io/ as a source. 
+### 1. Go into the Kodi File Manager and add https://serpentdrago.github.io/ as a source. 
 ![2023-01-10 19_45_22-Kodi](https://user-images.githubusercontent.com/17692472/211724989-9ccb83e6-c400-467d-8f2c-80fd75a584c3.png)
 ![2023-01-10 19_46_55-Kodi](https://user-images.githubusercontent.com/17692472/211725014-aea4ae78-fd4a-44da-979e-eae3164f4645.png)
 ![2023-01-10 19_46_59-Kodi](https://user-images.githubusercontent.com/17692472/211725043-fdb4453e-45fa-45f0-9010-c7b6bc35c9ae.png)
 ![2023-01-10 19_47_03-Kodi](https://user-images.githubusercontent.com/17692472/211725058-3ea9b736-a9bc-4a9e-be0f-40b5463d1d66.png)
 ![2023-01-10 19_47_18-Kodi](https://user-images.githubusercontent.com/17692472/211724986-30f4d0e6-8ebc-4eed-a5a2-0743017cfcd2.png)
 
-Enter `AuraMod AIO` as the name for the media source. 
+### Enter `AuraMod AIO` as the name for the media source. 
 ![2023-01-10 19_47_27-Kodi](https://user-images.githubusercontent.com/17692472/211725132-f8c82a4d-4955-4399-88a8-e07798fa0ddf.png)
 ![2023-01-10 19_47_34-Kodi](https://user-images.githubusercontent.com/17692472/211725141-d4166e27-8cfa-4a6f-bf77-2cfc90bfed3e.png)
 
-Then Install **repository.auramod.aio-1.0.zip** 
+### Then Install **repository.auramod.aio-1.0.zip** 
 ![2023-01-10 19_48_10-Kodi](https://user-images.githubusercontent.com/17692472/211725215-09529c2b-2115-45c1-a568-92708c1b4baf.png)
 ![2023-01-10 19_48_29-Kodi](https://user-images.githubusercontent.com/17692472/211725234-fb7a87c7-efc3-4269-af72-6b897631dc97.png)
 
-IF YOU SEE THIS, YOU DIDNT HEAD MY WARNING!
+## IF YOU SEE THIS, YOU DIDNT HEAD MY WARNING!
 
 ![2023-01-10 19_48_33-Kodi](https://user-images.githubusercontent.com/17692472/211725402-c802f747-ea2f-4e25-b0a4-8cf8ae93c45d.png)
 ![2023-01-10 19_48_53-Kodi](https://user-images.githubusercontent.com/17692472/211725413-27acced0-451b-4f61-b10c-d8cca2cae7ea.png)
@@ -62,14 +61,14 @@ IF YOU SEE THIS, YOU DIDNT HEAD MY WARNING!
 ![2023-01-10 19_49_22-Kodi](https://user-images.githubusercontent.com/17692472/211725466-6f369375-05ee-4976-abc4-df17b0a1dace.png)
 ![2023-01-10 19_49_27-Kodi](https://user-images.githubusercontent.com/17692472/211725481-7c0401de-0825-40bf-80db-b430b293a3ae.png)
 
-Go back to 
+### Go back to 
 ![2023-01-10 19_48_29-Kodi](https://user-images.githubusercontent.com/17692472/211725234-fb7a87c7-efc3-4269-af72-6b897631dc97.png)
 ![2023-01-10 19_49_44-Kodi](https://user-images.githubusercontent.com/17692472/211725944-c1d25dce-0c5a-4c98-a792-a2ccc6d86609.png)
 ![2023-01-10 19_49_49-Kodi](https://user-images.githubusercontent.com/17692472/211725960-272aa064-2600-48b3-97f9-a2121ba7e3cf.png)
 ![2023-01-10 19_50_43-Kodi](https://user-images.githubusercontent.com/17692472/211725972-70c62e99-3c4a-4570-b447-786decb07908.png)
 ![2023-01-10 19_51_05-Kodi](https://user-images.githubusercontent.com/17692472/211725982-c2659421-efa1-47c3-909a-2b9f6b461723.png)
 
-2. Install **Marcelveldt's BETA repository** and **jurialmunkey Alpha Repository** you can install them FROM _Auramod Repo AIO_ you just installed. _Install from repository_ **>** _Auramod Repo AIO_ **>** _Add-on Repository_
+### 2. Install **Marcelveldt's BETA repository** and **jurialmunkey Alpha Repository** you can install them FROM _Auramod Repo AIO_ you just installed. _Install from repository_ **>** _Auramod Repo AIO_ **>** _Add-on Repository_
 
 ![2023-01-10 19_51_12-Kodi](https://user-images.githubusercontent.com/17692472/211726110-9dad8378-a1b2-49f6-8bdc-ea39f93b36d1.png)
 ![2023-01-10 19_51_19-Kodi](https://user-images.githubusercontent.com/17692472/211726129-ac2b2852-8e24-4df3-9418-f1c615a9525d.png)
@@ -81,7 +80,7 @@ Go back to
 ![2023-01-10 19_52_08-Kodi](https://user-images.githubusercontent.com/17692472/211726633-6118ddae-1c31-4366-9759-de4e8f8791e9.png)
 ![2023-01-10 19_52_12-Kodi](https://user-images.githubusercontent.com/17692472/211726647-e18370aa-516a-41cb-be9b-d956edd21b6b.png)
 
-3. Install **Skin Helper Service** from _Marcelveldt's BETA repository_ by going to _install from repository_ **>** _Marcelveldt's BETA repository_ **>** _Context Menus_. 
+### 3. Install **Skin Helper Service** from _Marcelveldt's BETA repository_ by going to _install from repository_ **>** _Marcelveldt's BETA repository_ **>** _Context Menus_. 
 
 ![2023-01-10 19_53_08-Kodi](https://user-images.githubusercontent.com/17692472/211727848-1dd31132-8961-43f8-b5e1-3373930745da.png)
 ![2023-01-10 19_53_23-Kodi](https://user-images.githubusercontent.com/17692472/211727876-d753bd89-0355-4e1e-b9d1-8dbe1039271d.png)
@@ -98,7 +97,7 @@ Go back to
 ![2023-01-10 19_54_39-Kodi](https://user-images.githubusercontent.com/17692472/211728195-60154b15-b101-4f98-8183-78c2fc821ad7.png)
 **Wait for it to complete.**
 
-5. Install **TheMovieDb Helper** from _jurialmunkey Alpha Repository_ by going to _install from repository_ **>** _jurialmunkey Alpha Repository_ **>** _Video add-ons_. 
+### 5. Install **TheMovieDb Helper** from _jurialmunkey Alpha Repository_ by going to _install from repository_ **>** _jurialmunkey Alpha Repository_ **>** _Video add-ons_. 
 
 ![2023-01-10 19_54_51-Kodi](https://user-images.githubusercontent.com/17692472/211728337-4ff0be8c-edb5-45f4-a0ab-1cb0cb8ec3cd.png)
 ![2023-01-10 19_55_00-Kodi](https://user-images.githubusercontent.com/17692472/211728372-61900f2e-5cd8-4805-89da-dfda91d32c00.png)
@@ -116,7 +115,7 @@ Go back to
 ![2023-01-10 19_55_54-Kodi](https://user-images.githubusercontent.com/17692472/211728801-85df4b84-250b-45e2-887a-1d934cfcb441.png)
  **Wait for it to complete.**
 
-7. Install **AuraMOD** from _Auramod Repo AIO_ by going to _install from repository_ **>** _Auramod Repo AIO_ **>** _Look and feel_ **>** _Skin_.
+### 7. Install **AuraMOD** from _Auramod Repo AIO_ by going to _install from repository_ **>** _Auramod Repo AIO_ **>** _Look and feel_ **>** _Skin_.
 ![2023-01-10 19_56_56-Kodi](https://user-images.githubusercontent.com/17692472/211729234-ed49c601-c3e6-4670-868d-25d3043578b0.png)
 ![2023-01-10 19_57_00-Kodi](https://user-images.githubusercontent.com/17692472/211729258-94dcfff0-a39f-410b-858e-4404d6942cf9.png)
 ![2023-01-10 19_57_03-Kodi](https://user-images.githubusercontent.com/17692472/211729282-aed852dc-d766-4de7-a34f-37c1bc355ee4.png)
@@ -127,8 +126,6 @@ Go back to
 ![2023-01-10 19_58_34-Kodi](https://user-images.githubusercontent.com/17692472/211729558-0eee9824-1184-4390-aab8-286841690083.png)
 ![2023-01-10 19_58_38-Kodi](https://user-images.githubusercontent.com/17692472/211729608-fdad299b-bcfc-4ff7-87a3-6d998d636fc3.png)
 ![2023-01-10 19_58_44-Kodi](https://user-images.githubusercontent.com/17692472/211729669-d5faa874-1906-41c1-9c5f-d26b69f914b4.png)
-
-
 **Wait for it to complete** , switch skins when prompted.
 
-### Proceed to the [Wizard Install Walkthrough](https://github.com/jojobrogess/skin.auramod/wiki/Wizard-Install-Walkthrough)
+## Proceed to the [Wizard Install Walkthrough](https://github.com/jojobrogess/skin.auramod/wiki/Wizard-Install-Walkthrough)
