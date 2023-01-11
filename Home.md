@@ -8,7 +8,7 @@
 
 [Pre-Install Instructions](https://github.com/jojobrogess/skin.auramod/wiki/Install-Instructions)
 
-[Wizard Install Instructions](https://github.com/jojobrogess/skin.auramod/wiki/Wizard-Install-Instructions)
+[Wizard Install Walkthrough](https://github.com/jojobrogess/skin.auramod/wiki/Wizard-Install-Walkthrough)
 
 [Post-Install Instructions](https://github.com/jojobrogess/skin.auramod/wiki/Post-Install-Instructions)
 
