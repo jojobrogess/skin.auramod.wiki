@@ -3,7 +3,7 @@ Dependency Setup for various AuraMOd dependencies as well as an overview of sett
 
 **********************************************************************************************************************************************************
 
-Check out some of the pages below.
+### Check out some of the pages below.
 
 They will help with fully finishing the setup of the skin and with understanding what the settings actually do:
 
