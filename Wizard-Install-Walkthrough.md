@@ -1,3 +1,22 @@
+If you want a step by step photo walkthrough continue to the next section bellow.
+
+1. Select Run Wizard. Selecting Manual Setup, will exit the Wizard and take you to settings. From there you can select the buttons * and * and * select/re-select options. 
+2. This section will allow you to select the Home Layout Style.
+3. This section will allow you to select the Menu Layout.
+4. This section will allow you to select the Category Widget Size.
+5. A. Select Finish Setup. Hubs & Spotlights can be setup at a later time and is not a necessity/priotiy.
+5. B. Select Configure Hubs & Spotlights.
+6. *x*
+*I have to figure out how hubs and spotlights work, and make a tutorial for it.
+**As well as add a section bellow detailing the initial setup. 
+**Will get a more detailed info page at a later time
+
+### Proceed to the [Post Install Instructions](https://github.com/jojobrogess/skin.auramod/wiki/Post-Install-Instructions) in the wiki.
+
+***************************************************************************************************************************************************
+
+## Step by Step Photo Walkthrough Install Instructions:
+
 ![2023-01-10 19_58_38-Kodi](https://user-images.githubusercontent.com/17692472/211715048-fec2d9d9-c44d-482f-bb6a-5fada8ed1858.png)
 ![2023-01-10 19_58_44-Kodi](https://user-images.githubusercontent.com/17692472/211715066-cffa6cdc-a505-4842-9363-02ed61bd65b9.png)
 ![2023-01-10 19_58_50-Kodi](https://user-images.githubusercontent.com/17692472/211715090-2687ba78-caff-4506-b005-8ca0fef83319.png)
