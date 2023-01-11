@@ -3,7 +3,7 @@ Home Style & Menu Style Image and descriptions
 
 **********************************************************************************************************************************************************
 
-Check out some of the pages below.
+### Check out some of the pages below.
 
 They will help with fully finishing the setup of the skin and with understanding what the settings actually do:
 
