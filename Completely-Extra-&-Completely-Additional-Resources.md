@@ -1,3 +1,15 @@
+# Recommended File Editors:
+
+[Notepad++](https://notepad-plus-plus.org/)
+![notepad4ever](https://user-images.githubusercontent.com/17692472/211709530-e2a74d40-6ae3-4849-9415-c10b41e5aad3.png)
+
+[SBT or Sublime Text](https://www.sublimetext.com/)
+![og-full](https://user-images.githubusercontent.com/17692472/211709453-e90713e1-15fc-4f0b-b3d5-e86e24daf949.jpg)
+
+
+
+*******************************************************************************************************************************************************
+
 # [How to Run Multiple Kodi "Builds" Video](https://www.youtube.com/watch?v=7xivK4kaM58)
  This will allow you to run different builds that have different files installed on the same installation version.
 
