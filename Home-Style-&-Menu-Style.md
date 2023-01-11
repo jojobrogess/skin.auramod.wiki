@@ -1,7 +1,11 @@
 Home Style & Menu Style Image and descriptions 
 
 
-## -Additional Skin Setup & Information:
+**********************************************************************************************************************************************************
+
+Check out some of the pages below.
+
+They will help with fully finishing the setup of the skin and with understanding what the settings actually do:
 
 * [Dependency Setup](https://github.com/jojobrogess/skin.auramod/wiki/Dependency-Setup)
 * [Skin Settings]( https://github.com/jojobrogess/skin.auramod/wiki/Skin-Settings)
