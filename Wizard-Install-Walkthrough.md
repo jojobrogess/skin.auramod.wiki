@@ -1,1 +1,1 @@
-DELETE 
+Proceed to the [Post Install Instructions](https://github.com/jojobrogess/skin.auramod/wiki/Post-Install-Instructions) in the wiki.
