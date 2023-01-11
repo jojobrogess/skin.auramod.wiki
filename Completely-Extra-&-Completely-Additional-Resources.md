@@ -1,4 +1,142 @@
-# Recommended File Editors:
+# This Page will consist of RANDOM Resources
+Until there is enough of a group to start new pages
+
+*******************************************************************************************************************************************************
+
+## Recommended Skin Development Software:
+
+[Kodi Dev Kit](https://github.com/phil65/kodidevkit)
+
+In order to get everything working you need to manage your Kodi add-ons as a project while havin the add-on root as the only project folder.
+To allow JSON-RPC interaction with Kodi you also need to install script toolbox ( https://github.com/phil65/script.toolbox ) as well as activating JSON control via Kodi settings.
+Also, don´t forget to set up your KodiDevKit settings!
+
+### Feature list:
+
+##### Kodi Log:
+
+- Open log from command palette
+- Jump to code where exception ocurred by pressing shift+enter when line with path is selected
+
+
+##### Syntax Highlighting:
+
+- Added custom syntax highlighting for
+  - Kodi language files
+  - Kodi SkinXML files
+  - Kodi log files
+
+
+##### Tooltips:
+
+- Show english translation when label id is selected
+- Show additional translation of choice when label id is selected
+- Show actual color / color hex / alpha % for all color themes when color is selected
+- Show variable content
+- Show include content
+- Show font tag
+- Show constant value
+- Show value of selected Kodi InfoLabel in tooltip (by using JSON-RPC)
+- Show infos for selected image (image dimensions and file size)
+- Show window file name
+
+
+##### JSON-RPC: (newest script.toolbox version needed)
+
+- Auto-reload skin after saving xml
+- Execute builtins from command palette
+- Reload skin
+- Display Kodi InfoLabel
+
+
+##### Shortcuts:
+
+- Auto-completion for common Kodi snippets
+  - builtins
+  - boolean conditions
+  - window names
+  - include names
+  - variable names
+  - font names
+  - constant names
+
+
+##### Shortcuts:
+
+- Jump to include (shift+enter)
+- Jump to variable (shift+enter)
+- Jump to constant (shift+enter)
+- Jump to font (shift+enter)
+- Jump to label definition (shift+enter)
+- Jump to color definition (shift+enter)
+- Preview skin image (ctrl+enter)
+- Switch xml folder (ctrl+shift+enter)
+- Replicate code fragments (and insert asc. number starting with [offset]) (ctrl+shift+x)
+
+
+##### Fuzzy searches:
+
+- Search through all skin labels
+- Search through all textures including preview
+- Search through all available fonts
+- Search through all translated strings ($LOCALIZE[id]) of currently open file
+- Search through all boolean conditions
+- Search through all builtins
+
+
+##### Sanity checks:
+
+- Check for unused includes / invalid include references
+- Check for unused variables / invalid variable references
+- Check for unused fonts / invalid include font references
+- Check for unused labels / invalid label references
+- Check for invalid values / structure:
+  - invalid nodes
+  - invalid attributes
+  - invalid attribute values
+  - invalid node values
+  - invalid multiple nodes
+  - check for correct parantheses
+  - check "empty" action calls
+
+
+##### Context menu:
+
+- Move label to language file (creates entry in strings.po using the first free id and replaces selected text with $LOCALIZE[foo])
+- Go to Kodi online wiki (opens corresponding online help page, only for control types atm)
+- Preview skin image
+
+
+##### Misc:
+
+- Auto-check skin file on saving
+- SkinCheck can also be used from command line with "python script.py PATH_TO_ADDON"
+  - requires Python 3.3 interpreter
+- Build skin with texturepacker from command palette
+- Jump-to-Addon command
+
+
+##### Remote Actions
+
+- Quick access to common ADB commands:
+  - set remote IP
+  - connect to remote
+  - push add-on to remote
+  - pull log from remote
+  - clear temp folder on remote
+  - pull screenshot from remote
+  - reboot remote
+
+___
+
+**Note:** *Sublime Text 2 is not supported.  Also, KodiDevKit takes advantage of certain features of ST3 that have bugs in earlier ST3 releases or were implemented during betas.  For the best experience, use the latest ST3 dev build. Minimum required version is build 3084.*
+
+Available on PackageControl: https://packagecontrol.io/packages/KodiDevKit
+
+
+*******************************************************************************************************************************************************
+
+## Recommended File Editors:
 
 [Notepad++](https://notepad-plus-plus.org/)
 ![notepad4ever](https://user-images.githubusercontent.com/17692472/211709530-e2a74d40-6ae3-4849-9415-c10b41e5aad3.png)
@@ -6,23 +144,21 @@
 [SBT or Sublime Text](https://www.sublimetext.com/)
 ![og-full](https://user-images.githubusercontent.com/17692472/211709453-e90713e1-15fc-4f0b-b3d5-e86e24daf949.jpg)
 
-
-
 *******************************************************************************************************************************************************
 
-# [How to Run Multiple Kodi "Builds" Video](https://www.youtube.com/watch?v=7xivK4kaM58)
+### [How to Run Multiple Kodi "Builds" Video](https://www.youtube.com/watch?v=7xivK4kaM58)
  This will allow you to run different builds that have different files installed on the same installation version.
 
 *******************************************************************************************************************************************************
 
-# Kodi in Portable Mode *Only works in Windows
+### Kodi in Portable Mode *Only works in Windows
 This will allow you to run Kodi in multiple different versions on the same machine.
 
 More information can be found about this here [Portable Mode](https://kodi.wiki/view/Portable_mode), in the Kodi Wiki.
 
 
 
-## If you have a requirement to run a different version of Kodi or multiple of the same version without removing your current installation, Kodi has the ability to run in portable mode.
+### If you have a requirement to run a different version of Kodi or multiple of the same version without removing your current installation, Kodi has the ability to run in portable mode.
 
 ### Follow these steps to install additional Kodi setups on the same computer.
 
