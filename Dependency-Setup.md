@@ -1,6 +1,8 @@
 Dependency Setup for various AuraMOd dependencies as well as an overview of settings and what they do with images and descriptions
 
 
+## -Additional Skin Setup & Information:
+
 * [Home Style & Menu Style]( https://github.com/jojobrogess/skin.auramod/wiki/Home-Style-&-Menu-Style) 
 * [Skin Settings]( https://github.com/jojobrogess/skin.auramod/wiki/Skin-Settings)
 * [Menu & Widgets How To](https://github.com/jojobrogess/skin.auramod/wiki/Menu-&-Widgets-How-To)
