@@ -39,5 +39,7 @@
 
 [Issue Reporting & Log File -How-to](https://github.com/jojobrogess/skin.auramod/wiki/Issue-Reporting-and-Log-File--How-to)
 
+[Completely Extra & Completely Additional Resources](https://github.com/jojobrogess/skin.auramod/wiki/Completely-Extra-&-Completely-Additional-Resources)
+
 *****************************************************************************************************************************************************
 
