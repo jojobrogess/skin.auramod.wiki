@@ -1,18 +1,21 @@
 ## If you want a step by step photo walkthrough, continue to the next section bellow.
 
-1. Select Run Wizard. Selecting Manual Setup, will exit the Wizard and take you to settings. From there you can select the buttons * and * and * select/re-select options. 
-2. This section will allow you to select the type of Home Layout Style you want.
-3. This section will allow you to select the type of Menu Layout you want.
-4. This section will allow you to select the type of Category Widget Size you want.
-5. A. Select Finish Setup. Hubs & Spotlights can be setup at a later time and is not a necessity/priotiy.
-5. B. Select Configure Hubs & Spotlights.
-6. *x*
+1. Select Run Wizard. 
+   * Selecting Manual Setup, will exit the Wizard and take you to settings. (**NOT ADVISED**). If you select this, go to the bottom of this page for more information.
+2. This section will allow you to choose the overall layout of the skin.(Aura or Netflix)
+3. This section will allow you to choose the orientation of the Menu Bar.(Vertical/Horizontal and labels/icons)
+4. This section will allow you to select the size of Category Widgets. 
+5. Select Finish Setup. 
+   * Hubs & Spotlights can be setup at a later time and is not a necessity/priority.
+6. *x* unknown atm
+
 *I have to figure out how hubs and spotlights work, and make a tutorial for it.
+
 **As well as add a section bellow detailing the initial setup. 
+
 **It will get a more detailed info page at a later time
 
-### Proceed to the [Post Install Instructions](https://github.com/jojobrogess/skin.auramod/wiki/Post-Install-Instructions) in the wiki.
-If you want to skip the Post-Install Instructions (**WHICH IS NOT ADVISED**) and just set up the skin a little follow this:
+## Proceed to the [Post Install Instructions](https://github.com/jojobrogess/skin.auramod/wiki/Post-Install-Instructions) in the wiki.
 
 ***************************************************************************************************************************************************
 
@@ -52,7 +55,7 @@ If you want to skip the Post-Install Instructions (**WHICH IS NOT ADVISED**) and
 ***************************************************************************************************************************************************
 ***************************************************************************************************************************************************
 
-If you want to skip the Post-Install Instructions (**WHICH IS NOT ADVISED**) and just set up the skin a little follow this:
+If you want to skip the Post-Install Instructions (**NOT ADVISED**) and just set up the skin a little follow this:
 
 ![2023-01-10 20_00_14-Kodi](https://user-images.githubusercontent.com/17692472/211723435-aa2542b9-3c05-47bf-a7ae-8a2699e6b939.png)
 ![2023-01-10 20_00_25-Kodi](https://user-images.githubusercontent.com/17692472/211723496-4fa3a890-ee4f-4f43-96b2-84f7451fd296.png)
@@ -61,14 +64,27 @@ If you want to skip the Post-Install Instructions (**WHICH IS NOT ADVISED**) and
 ![2023-01-10 20_00_49-Kodi](https://user-images.githubusercontent.com/17692472/211723516-89eb5c16-2566-42d4-9c7d-52ff95a799c7.png)
 
 
-### Since you skipped the Post-Install(**WHICH WAS NOT ADVISED**), You might want to check out some of these other pages below. 
+***************************************************************************************************************************************************
+
+### Since you skipped the Post-Install (**WHICH WAS NOT ADVISED**)
+
+You might want to check out some of this information and pages below.
 They will help with fully finishing the setup of the skin and with understanding what the settings actually do:
 
-* [Dependency Setup](https://github.com/jojobrogess/skin.auramod/wiki/Dependency-Setup)
-* [Home Style & Menu Style]( https://github.com/jojobrogess/skin.auramod/wiki/Home-Style-&-Menu-Style) 
-* [Skin Settings]( https://github.com/jojobrogess/skin.auramod/wiki/Skin-Settings)
-* [Menu & Widgets How To](https://github.com/jojobrogess/skin.auramod/wiki/Menu-&-Widgets-How-To)
-* [Movie & TV Hubs](https://github.com/jojobrogess/skin.auramod/wiki/Movie-&-TV-Hubs)
-* [Home Spotlights](https://github.com/jojobrogess/skin.auramod/wiki/Home-Spotlights)
-* [Search Lists -How To](https://github.com/jojobrogess/skin.auramod/wiki/Search-Lists)
+*Create short setup tutorial for menu & widgets
+
+These settings are located in the main settings window:
+
+      * The `Home Style` button will help you with choosing the overall layout of the skin.(Aura or Netflix)
+      * The `Menu Style` button will help you with choosing the orientation of the Menu Bar.(Vertical/Horizontal and labels/icons)
+      * The `Menu & Widgets` button will help with creating and organizing the menu's and widgets that get displayed throughout the skin.
+      * Buttons like: `TV Hubs` and `Movie Hubs`, and `Home Spotlights` allow you to create highlighted lists. 
+
+ * [Dependency Setup](https://github.com/jojobrogess/skin.auramod/wiki/Dependency-Setup)
+ * [Home Style & Menu Style]( https://github.com/jojobrogess/skin.auramod/wiki/Home-Style-&-Menu-Style) 
+ * [Skin Settings]( https://github.com/jojobrogess/skin.auramod/wiki/Skin-Settings)
+ * [Menu & Widgets How To](https://github.com/jojobrogess/skin.auramod/wiki/Menu-&-Widgets-How-To)
+ * [Movie & TV Hubs](https://github.com/jojobrogess/skin.auramod/wiki/Movie-&-TV-Hubs)
+ * [Home Spotlights](https://github.com/jojobrogess/skin.auramod/wiki/Home-Spotlights)
+ * [Search Lists -How To](https://github.com/jojobrogess/skin.auramod/wiki/Search-Lists)
 
