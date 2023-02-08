@@ -191,3 +191,37 @@ More information can be found about this here [Portable Mode](https://kodi.wiki/
 Location of [Kodi data folder](https://kodi.wiki/view/Kodi_data_folder)
     When using Portable Mode, the location of the [Kodi data folder](https://kodi.wiki/view/Kodi_data_folder) is moved into the portable installation folder and named portable_data
     Using the image example, the Kodi data folder will be located in E:\Kodi v18\portable_data
+
+
+*******************************************************************************************************************************************************
+
+https://kodi.wiki/view/Basic_playlists#Queue_Method
+
+Queue Method
+
+While browsing your library, you have the ability to queue items for playback. These items are added to a temporary playlist.
+
+This temporary playlist can be accessed from the [Sideblade menu](https://kodi.wiki/view/Basic_controls#Sideblade_Menu) and can be further edited and saved as a Basic playlist.
+
+Using this method, Basic Playlists can be created for Music and Videos from either the files or library structure.
+
+
+![1600px-Music-Playlist04](https://user-images.githubusercontent.com/17692472/217442820-fee9d6ec-34ac-4346-82e1-db36373ae2df.jpg)  Browse your library or browse your folder structure
+
+
+![1600px-Music-Playlist05](https://user-images.githubusercontent.com/17692472/217442875-9459fd88-c0e9-43b1-9076-d77b1a267b0b.jpg)  Select Go to playlist from the left sideblade menu
+
+
+![1600px-Music-Playlist06](https://user-images.githubusercontent.com/17692472/217442930-f1fd0219-2479-4c09-834f-40ef7e1438cd.jpg)  The playlist view. Note the combined Movies and Episodes.
+
+Adding Items
+    Highlight the item to be added then using one of the following two methods
+
+        Press Q on your keyboard, or
+        From the [Context Menu](https://kodi.wiki/view/Basic_controls#Context_Menu) select Queue item
+
+    Repeat as necessary and all items will be added to the temporary playlist.
+
+Accessing the Playlist
+    From the [Sideblade menu](https://kodi.wiki/view/Basic_controls#Sideblade_Menu) select Go to playlist
+    Once you enter the playlist, the options for editing and saving are similar to the Playlist Editor detailed above.
