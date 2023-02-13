@@ -31,4 +31,4 @@ This will allow you to choose when to update, and help with avoiding bugs.
 7. Install AuraMOD from Auramod Repo AIO by going install from repository > Auramod Repo AIO > Look and feel > Skin Wait for it to complete , switching skins when prompted
 
 ## Proceed to the Wizard Install Walkthrough: 
-[Text Walk-Through](https://github.com/jojobrogess/skin.auramod/wiki/Wizard-Install-Walkthrough) | [Photo Walk-Through]()
+### [Text Walk-Through](https://github.com/jojobrogess/skin.auramod/wiki/Wizard-Install-Walkthrough) | [Photo Walk-Through]()
