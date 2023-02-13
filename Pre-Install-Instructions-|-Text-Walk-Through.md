@@ -32,3 +32,9 @@ This will allow you to choose when to update, and help with avoiding bugs.
 
 ## Proceed to the Wizard Install Walk-Through: 
 ### [Text Walk-Through](https://github.com/jojobrogess/skin.auramod/wiki/Wizard-Install-%7C-Text-Walk-Through) | [Photo Walk-Through](https://github.com/jojobrogess/skin.auramod/wiki/Wizard-Install-%7C-Photo-Walk-Through)
+
+*****************************************************************************************************************************************************
+*****************************************************************************************************************************************************
+
+### Want the Pre-Install Photo Instructions instead?
+[Photo Walk Through](https://github.com/jojobrogess/skin.auramod/wiki/Pre-Install-Instructions-%7C-Photo-Walk-Through)
