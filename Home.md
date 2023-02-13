@@ -22,19 +22,19 @@ Post-Install Instructions: [Walk-Through](https://github.com/jojobrogess/skin.au
 
 [Home & Menu Style, & Category Widget Size](https://github.com/jojobrogess/skin.auramod/wiki/Home-Style-&-Menu-Style-&-Category-Widget-Size)
 
+[Skin Settings]( https://github.com/jojobrogess/skin.auramod/wiki/Skin-Settings)
+
 *****************************************************************************************************************************************************
 
 ## -Additional Skin Setup & Information:
 
-[Skin Settings]( https://github.com/jojobrogess/skin.auramod/wiki/Skin-Settings)
+[Menu & Widgets](https://github.com/jojobrogess/skin.auramod/wiki/Menu-&-Widgets--How-To-&-Descirption)
 
-[Menu & Widgets -How To](https://github.com/jojobrogess/skin.auramod/wiki/Menu-&-Widgets-How-To)
+[Movie & TV Hubs](https://github.com/jojobrogess/skin.auramod/wiki/Movie-&-TV-Hubs--How-To-&-Descirption)
 
-[Movie & TV Hubs](https://github.com/jojobrogess/skin.auramod/wiki/Movie-&-TV-Hubs)
+[Home Spotlights](https://github.com/jojobrogess/skin.auramod/wiki/Home-Spotlights--How-To-&-Descirption)
 
-[Home Spotlights](https://github.com/jojobrogess/skin.auramod/wiki/Home-Spotlights)
-
-[Search Lists -How To](https://github.com/jojobrogess/skin.auramod/wiki/Search-Lists)
+[Search Lists](https://github.com/jojobrogess/skin.auramod/wiki/Search-Lists--How-To-&-Descirption)
 
 *****************************************************************************************************************************************************
 
@@ -45,4 +45,8 @@ Post-Install Instructions: [Walk-Through](https://github.com/jojobrogess/skin.au
 [Completely Extra & Completely Additional Resources](https://github.com/jojobrogess/skin.auramod/wiki/Completely-Extra-&-Completely-Additional-Resources)
 
 *****************************************************************************************************************************************************
+*****************************************************************************************************************************************************
 
+### -Known Skin Issues
+
+[UnFixable Bugs](https://github.com/jojobrogess/skin.auramod/wiki/UnFixable-Bugs)
