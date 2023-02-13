@@ -91,4 +91,6 @@
 ![2023-01-10 19_58_44-Kodi](https://user-images.githubusercontent.com/17692472/211729669-d5faa874-1906-41c1-9c5f-d26b69f914b4.png)
 **Wait for it to complete** , switch skins when prompted.
 
-## Proceed to the [Wizard Install Walkthrough](https://github.com/jojobrogess/skin.auramod/wiki/Wizard-Install-Walkthrough)
+
+## Proceed to the Wizard Install Walk-Through: 
+### [Text Walk-Through](https://github.com/jojobrogess/skin.auramod/wiki/Wizard-Install-%7C-Text-Walk-Through) | [Photo Walk-Through](https://github.com/jojobrogess/skin.auramod/wiki/Wizard-Install-%7C-Photo-Walk-Through)
