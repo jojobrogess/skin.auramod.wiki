@@ -1,4 +1,5 @@
-## If you want a step by step photo walkthrough, continue to the next section bellow.
+# If you want a step by step photo walk-through, go to bottom.
+
 
 1. Select Run Wizard. 
    * Selecting Manual Setup, will exit the Wizard and take you to settings. (**NOT ADVISED**). If you select this, go to the bottom of this page for more information.
@@ -18,3 +19,6 @@
 ## Proceed to the [Post Install Instructions](https://github.com/jojobrogess/skin.auramod/wiki/Post-Install-Instructions) in the wiki.
 
 ***************************************************************************************************************************************************
+***************************************************************************************************************************************************
+
+### Wizard Install Walk-Through: [Photo Walk-Through](https://github.com/jojobrogess/skin.auramod/wiki/Wizard-Install-%7C-Photo-Walk-Through)
