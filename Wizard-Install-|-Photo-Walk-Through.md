@@ -1,5 +1,4 @@
-
-## Step by Step Photo Walkthrough Install Instructions:
+# Step by Step Photo Walkthrough Install Instructions:
 
 ![2023-01-10 19_58_38-Kodi](https://user-images.githubusercontent.com/17692472/211715048-fec2d9d9-c44d-482f-bb6a-5fada8ed1858.png)
 ![2023-01-10 19_58_44-Kodi](https://user-images.githubusercontent.com/17692472/211715066-cffa6cdc-a505-4842-9363-02ed61bd65b9.png)
