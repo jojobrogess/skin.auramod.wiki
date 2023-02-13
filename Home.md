@@ -6,11 +6,12 @@
 
 ## -Install Instructions:
 
-[Pre-Install Instructions](https://github.com/jojobrogess/skin.auramod/wiki/Install-Instructions)
+Pre-Install Instructions: [Text Walk-Through](https://github.com/jojobrogess/skin.auramod/wiki/Install-Instructions) | [Photo Walk-Through](https://github.com/jojobrogess/skin.auramod/wiki/Install-Instructions-%7C-Photo-Walk-Through)
 
-[Wizard Install Walkthrough](https://github.com/jojobrogess/skin.auramod/wiki/Wizard-Install-Walkthrough)
+Wizard Install Walkthrough: [Text Walk-Through](https://github.com/jojobrogess/skin.auramod/wiki/Wizard-Install-Walkthrough) | [Photo Walk-Through]()
 
-[Post-Install Instructions](https://github.com/jojobrogess/skin.auramod/wiki/Post-Install-Instructions)
+Post-Install Instructions: [Text Walk-Through](https://github.com/jojobrogess/skin.auramod/wiki/Post-Install-Instructions) | [Photo Walk-Through]()
+
 
 
 *****************************************************************************************************************************************************
