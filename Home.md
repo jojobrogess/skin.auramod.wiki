@@ -20,7 +20,7 @@ Post-Install Instructions: [Walk-Through](https://github.com/jojobrogess/skin.au
 
 [Dependency List and Setup](https://github.com/jojobrogess/skin.auramod/wiki/Dependency-Setup)
 
-[Home Style & Menu Style]( https://github.com/jojobrogess/skin.auramod/wiki/Home-Style-&-Menu-Style)
+[Home & Menu Style, & Category Widget Size](https://github.com/jojobrogess/skin.auramod/wiki/Home-Style-&-Menu-Style-&-Category-Widget-Size)
 
 *****************************************************************************************************************************************************
 
