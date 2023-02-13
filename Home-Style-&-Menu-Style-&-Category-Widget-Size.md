@@ -1,4 +1,4 @@
-Home Style & Menu Style Image and descriptions 
+Home Style & Menu Style & Category Widget Size Photos and descriptions 
 
 
 **********************************************************************************************************************************************************
