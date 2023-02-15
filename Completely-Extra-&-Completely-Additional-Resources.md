@@ -225,3 +225,69 @@ Adding Items
 Accessing the Playlist
     From the [Sideblade menu](https://kodi.wiki/view/Basic_controls#Sideblade_Menu) select Go to playlist
     Once you enter the playlist, the options for editing and saving are similar to the Playlist Editor detailed above.
+
+*******************************************************************************************************************************************************
+
+https://kodi.wiki/view/Skin_Optimizations
+
+## Why to optimize skins
+
+While the PC the skin is written on might be fast enough to render the GUI at 4k/60fps, it might be too expensive to run on lower end hardware. This page will give examples how to optimize skins, focusing on GPU performance.
+
+In general, the two most important resources on the GPU are memory bandwidth and computing power. Different systems might show different bottlenecks to render the GUI, but the following topics should help both. 
+
+## Analysis via Renderdoc
+
+It is highly advised to use a tool like Renderdoc, a debugging program for computer graphics. While it offers a lot of features for graphics developers, it is also suitable for skinners to check for issues in the GUI layer compositing. With Renderdoc, the amount of overdraw can easily be judged.
+
+A tutorial how it can aid in skin development can be found [here](https://kodi.wiki/view/Debugging_via_Renderdoc).
+
+*******************************************************************************************************************************************************
+
+## What's Renderdoc?
+
+Renderdoc (https://renderdoc.org/) is a free graphics debugger for OpenGL and DirectX. It can record, store and replay frames rendered by an application. It exposes a plethora of information related to the commands the GPU receives.
+
+The scope of this tutorial is to give you an idea how it can be used to debug Kodi skins. 
+
+## Capturing a frame
+
+Firstly, it is highly recommended to disable [smart redraw](https://kodi.wiki/view/Advancedsettings.xml#smartredraw) and [dirty regions](https://kodi.wiki/view/Advancedsettings.xml#algorithmdirtyregions) in Kodi.
+
+Install and run Renderdoc. Go to the "Launch Application" tab, select the Kodi executable and click "Launch"
+
+![797px-Renderdoc_start](https://user-images.githubusercontent.com/17692472/218911054-3178b31f-8a12-479c-ae32-1e3ee3883956.png)
+
+Kodi should start up. Navigate to a view you want to analyze. In Renderdoc, select "Capture Frame(s) Immediately". The capture should show up. Activate it via double click. 
+
+![Renderdoc_capture](https://user-images.githubusercontent.com/17692472/218911697-1e3e9b7d-f8e8-4824-ae12-6d71a647c892.png)
+
+## Analyzing frame composition
+
+Select the "Texture Viewer" tab. In the "Event Browser" on the left hand side, extend the "Colour Pass" list on the left. There you can 'replay' each draw command the GPU receives for this frame. On the main screen, you will see the state of the framebuffer at the selected GPU command. 
+
+![Renderdoc_drawcalls](https://user-images.githubusercontent.com/17692472/218912118-222759d8-935f-4dea-8692-073cb05201a4.png)
+
+On the right, you can switch to the input texture of the selected draw command. With a click on the thumbnail, it will show up on the main screen. The alpha channel is off by default, so some textures might look a bit odd.
+
+By right clicking on the main screen, the content of the selected pixel can be analyzed. 
+
+## Overlays
+
+Some overlays have relevance for Kodi. Select one with the dropdown menu. 
+
+![Renderdoc_overlays](https://user-images.githubusercontent.com/17692472/218912182-c5246067-fd75-4275-8f97-c8dcd06c713e.png)
+
+## Highlight Drawcall
+
+Shows the boundary box of the selected draw call.
+
+## Wireframe mesh
+
+Shows the geometry the current selected draw call is using.
+
+## Quad Overdraw (Pass)
+
+Shows the accumulated amount of overdraw of the currently selected draw call. This is the most interesting overlay. It shows how many layers are making up the skin. The colors change with each layer applied. Right click on a pixel to see how many layers are drawn. 
+
+![Renderdoc_overdraw](https://user-images.githubusercontent.com/17692472/218912231-8e19acb6-6eea-4217-8e5a-59811788e883.png)
